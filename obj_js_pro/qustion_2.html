@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>qustion 2</title>
+</head>
+<body>
+
+    <!--Program 02 : Make an object book with keys: title, author, and pages. Access and print all values -->
+
+    <h1  style="text-align: center;">object book</h1>
+    <p id="about_obj" style="text-align: center;">
+        
+    </p>
+
+
+    <script>
+let book={
+    title:"india",
+    author:"omkar",
+    page:"2211",
+
+    
+
+};
+
+print_about=function(){
+         for (const key in book) {
+    
+       about+= `${key}: ${book[key]} <br>`;
+    
+    } 
+    }
+
+
+
+let about="";
+
+print_about();
+
+     const About_obj=document.getElementById("about_obj");
+
+    About_obj.innerHTML=about;
+
+    </script>
+</body>
+</html>

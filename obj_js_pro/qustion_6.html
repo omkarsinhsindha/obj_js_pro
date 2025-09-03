@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>question 6</title>
+</head>
+<body>
+
+    <h1>question 6</h1>
+    <p>  Create an array of product objects with name, price, quantity. Find total value of stock (price * quantity for all products).
+ </p>
+    
+
+<script>
+let products = [
+  { name: "Laptop", price: 49999, quantity: 5 },
+  { name: "Phone", price: 19999, quantity: 10 },
+  { name: "Tablet", price: 14499, quantity: 8 }
+];
+
+let totalValue = 0;
+
+for (let i = 0; i < products.length; i++) {
+  totalValue += products[i].price * products[i].quantity;
+}
+
+console.log(totalValue);
+
+
+    
+</script>
+
+</body>
+</html>

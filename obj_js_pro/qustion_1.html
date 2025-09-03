@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>qustion 1</title>
+</head>
+<body>
+
+    <!-- Program 01 : Create an object car with properties brand, model, and year. Print only the brand. -->
+
+    <h1  style="text-align: center;">object car</h1>
+    <p id="about_obj" style="text-align: center;">
+        
+    </p>
+
+
+    <script>
+let car={
+    brand:"mahindra",
+    model:"XUV700",
+    year:"2025"
+};
+
+
+
+let about="";
+ for (const key in car) {
+    if (key=='brand'){
+       about+= `${key}: ${car[key]} <br>`;
+    }
+    } 
+
+
+     const About_obj=document.getElementById("about_obj");
+
+    About_obj.innerHTML=about;
+
+    </script>
+</body>
+</html>
